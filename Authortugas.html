@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Website Picsum</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: linear-gradient(to right, #e3f2fd, #fce4ec);
+        margin: 0;
+        padding: 0;
+        text-align: center;
+      }
+
+      h2 {
+        color: #333;
+        margin-top: 20px;
+      }
+
+      .container {
+        margin: 30px auto;
+        padding: 20px;
+        background: #fff;
+        border-radius: 12px;
+        width: 420px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+      }
+
+      .nav-buttons {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 15px;
+      }
+
+      button {
+        background-color: #2196f3;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        font-size: 16px;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      button:hover {
+        background-color: #1565c0;
+      }
+
+      #author {
+        font-weight: bold;
+        color: #333;
+        font-size: 16px;
+      }
+      img {
+        width: 400px;
+        height: auto;
+        border-radius: 10px;
+        box-shadow: 0 3px 8px rgba(0, 0, 0, 0.3);
+      }
+      
+    </style>
+  </head>
+  <body>
+
+    <h2>Navigasi Gambar Picsum</h2>
+
+    <div class="container">
+      <div class="nav-buttons">
+        <button id="prev">&lt;&lt;</button>
+        <span id="author">Memuat...</span>
+        <button id="next">&gt;&gt;</button>
+      </div>
+      <img id="photo" src="" alt="Gambar dari Picsum" />
+    </div>
+    
+    <script type="module" src="Main.js"></script>
+  </body>
+</html>
